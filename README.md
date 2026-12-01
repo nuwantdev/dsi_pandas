@@ -7,5 +7,8 @@
 5. Adding and Droping Columns (Pandas way, without using numpy)
 6. Sorting & Ranking Data
 7. Selecting Rows and Columnss
-8. 
+8. Renaming Column Names
+9. 
+10. 
+11. 
 
