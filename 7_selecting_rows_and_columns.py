@@ -43,3 +43,14 @@ print(
         customer_details["customer_id"] == 3, ["customer_id", "gender"]
     ]
 )
+
+# '&' is working element wise operations in Pandas Seriess
+# 'and' works with single boolean values
+condition_1=(customer_details["customer_id"] == 3) & (customer_details["gender"] == 'F') 
+print(customer_details.loc[condition_1])
+
+condition_2 = customer_details["customer_id"].isin([3,10])
+print(customer_details.loc[condition_2])
+
+# Filtering other customers except customer id 3,10
+print(customer_details.loc[~condition_2])
