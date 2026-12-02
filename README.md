@@ -8,7 +8,7 @@
 6. Sorting & Ranking Data
 7. Selecting Rows and Columnss
 8. Renaming Column Names
-9. 
+9. Joining & Merging
 10. 
 11. 
 
